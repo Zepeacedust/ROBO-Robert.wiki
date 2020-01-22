@@ -1,1 +1,2 @@
-# Welcome to the ROBO-Robert wiki!
+<h3>Welcome to the ROBO-Robert wiki!</h3>
+<p>Hér á þessu wiki geturu fundið lýsingu á kóðan og forrituna, lýsing á vélmennið og vélbúnað, lýsing á liðinu og svo reglur fyrir kepnina með útkýringu á leiknum.</p>
