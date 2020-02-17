@@ -1,0 +1,1 @@
+# Hér skulum við skrifa um Reglur(með myndum) í leiknum.
