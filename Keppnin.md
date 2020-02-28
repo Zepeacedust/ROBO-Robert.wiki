@@ -1,0 +1,1 @@
+# lýsing á leiknum með myndum
