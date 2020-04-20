@@ -38,4 +38,4 @@ YR13 Vélmenni sem brjóta reglurnar þurfa vera sannaðar til að brjóta reglu
 
 YR14 Ekki geturu neitt andstæðing til að brjóta á sig
 
-YR15 Ekki halda andstæðing fastan í meira en 5 sekóndum
+YR15 Ekki halda andstæðingi föstum í meira en 5 sekúndum
