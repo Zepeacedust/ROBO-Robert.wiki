@@ -1,11 +1,4 @@
 # Hér skulum við skrifa um Reglur í leiknum.
-
-S1. Ef virkni vélmensins eða hegðun liðs er talið óöruggt á mati dómara. afbrotarliðið getur verið takið úr umferðina   eða jafnvel alla keppnina. <br>
-S2. Ef vélmeni kemst útaf mun það vera úr leik þar sem er eftir af umferðini. <br>
-<br>
-G1. Berið virðingu fyrir alla í keppnina og hegðið Íþróttamannlega <br>
-G2. 
-
 # Öryggis reglur:
 
 ÖR1 Ef dómari telur að vélmeni eða lið skapar hættu eða eyðleggur leiksvæðið eru sú sekkir taknir úr leik eða bannaðir.
