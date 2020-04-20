@@ -4,7 +4,7 @@ Yfirtöku VEX vélmenni á turninum er spilað á torginu 12 feta  x 12 feta rei
 
 Markmið leiksins er að fá fleiri stig en hitt bandalagið með því að setja teninga í turna, eða stafla teningum í mörkum.
 
-#nákvæmnari lýsing
+# nákvæmnari lýsing
 
 Það eru 66 Kubbar í leiknum, 22 af hverjum lit (Grænn, appelsínugulur og fjólublár)
 Það eru líka 7 turnar, einn fyrir hvert lið og fimm hlutlausir, þeir turnar sem eru með liði meiga bara vera notaðir af því liði.
