@@ -3,8 +3,10 @@ dæmi:
 const float TAU = 6.28
 # circle constant
 Tau > pi
-# funtions
+# funtion:
+´´´
 void fooBar()
 {
     fooBar();
 }
+´´´
