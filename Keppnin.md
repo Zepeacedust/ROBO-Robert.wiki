@@ -1,1 +1,7 @@
-# lýsing á leiknum með myndum
+# lýsing á leiknum
+markmið keppninnar er að stafla kubbum á heimasvæði.
+það eru tvö lið (ratt og blátt)
+
+fyrstu 15 sekódurnar af keppni eru keyrðir sjálfvirkt þar sem enginn fær að stýra vélmennunum síðan eru 90 sek af fjarstýrðum tíma.
+
+það eru þrír litir af kubbum, hver kubbut gefur magn af stigum jafnt og 1 + magnið af kubbum sem hafa verið settir upp í turn.
